@@ -1,0 +1,14 @@
+FENCING=0 root=/php-0-20261229-170110
+A paused monotonic=848072.707933
+B leader monotonic=848084.744601 failover=12.037 s
+B finished version=1 paused=36.175 s
+A resumed
+pointer version=2 {'owner': 'A', 'epoch': 1, 'key': 'php-0-20261229-170110/A-1.json'}
+verified A, B and pointer: 950 pairs, 1987 total
+FENCING=1 root=/php-1-20261229-170157
+A paused monotonic=848119.391484
+B leader monotonic=848130.754379 failover=11.363 s
+B finished version=1 paused=35.554 s
+A resumed
+pointer version=1 {'owner': 'B', 'epoch': 2, 'key': 'php-1-20261229-170157/B-2.json'}
+verified A, B and pointer: 950 pairs, 1987 total

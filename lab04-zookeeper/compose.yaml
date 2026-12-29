@@ -1,0 +1,42 @@
+name: vk-lab04
+x-zk: &zk
+  image: zookeeper:3.9.6
+  environment: &env
+    ZOO_SERVERS: server.1=zk1:2888:3888;2181 server.2=zk2:2888:3888;2181 server.3=zk3:2888:3888;2181
+    ZOO_TICK_TIME: 2000
+    ZOO_INIT_LIMIT: 10
+    ZOO_SYNC_LIMIT: 5
+    ZOO_4LW_COMMANDS_WHITELIST: srvr,ruok
+    ZOO_ADMINSERVER_ENABLED: "false"
+services:
+  zk1:
+    <<: *zk
+    hostname: zk1
+    environment:
+      <<: *env
+      ZOO_MY_ID: "1"
+    ports: ["127.0.0.1:22181:2181"]
+    volumes: ["data1:/data", "log1:/datalog"]
+  zk2:
+    <<: *zk
+    hostname: zk2
+    environment:
+      <<: *env
+      ZOO_MY_ID: "2"
+    ports: ["127.0.0.1:22182:2181"]
+    volumes: ["data2:/data", "log2:/datalog"]
+  zk3:
+    <<: *zk
+    hostname: zk3
+    environment:
+      <<: *env
+      ZOO_MY_ID: "3"
+    ports: ["127.0.0.1:22183:2181"]
+    volumes: ["data3:/data", "log3:/datalog"]
+volumes:
+  data1:
+  log1:
+  data2:
+  log2:
+  data3:
+  log3:

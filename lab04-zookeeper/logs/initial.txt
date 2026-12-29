@@ -1,0 +1,6 @@
+FENCING=0 root=/php-0-20261229-170002
+A paused monotonic=848005.374496
+B leader monotonic=848016.745545 failover=11.371 s
+B finished version=1 paused=35.499 s
+A resumed
+coordinator.py: write /checkpoint -> tx.commit(): kazoo.exceptions.ConnectionLoss

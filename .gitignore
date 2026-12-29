@@ -3,3 +3,4 @@ __pycache__/
 .env
 *.tmp
 lab03-mapreduce/work/
+lab04-zookeeper/work/
