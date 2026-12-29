@@ -1,0 +1,2 @@
+NAME            PHASE       REASON      EXIT
+measure-7n4x9   Succeeded   Completed   0

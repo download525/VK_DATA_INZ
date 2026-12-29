@@ -1,0 +1,11 @@
+NAME                          READY   STATUS      RESTARTS   AGE
+pod/measure-7n4x9             0/1     Completed   0          36s
+pod/oom-mdqqp                 0/1     OOMKilled   0          40s
+pod/rustfs-54bd89b696-vvhjv   1/1     Running     0          11s
+pod/single-4d9k7              0/1     Completed   0          11s
+
+NAME             TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+service/rustfs   ClusterIP   10.96.239.107   <none>        9000/TCP   11s
+
+NAME                           STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+persistentvolumeclaim/rustfs   Bound    pvc-f2e5e868-aeaf-4f87-9079-8892a51d6567   1Gi        RWO            standard       <unset>                 11s

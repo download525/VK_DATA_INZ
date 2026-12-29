@@ -1,0 +1,60 @@
+NODE                   CPU
+vk-dz5-control-plane   16
+
+> Allocated resources:
+    (Total limits may be over 100 percent, i.e., overcommitted.)
+    Resource           Requests    Limits
+    --------           --------    ------
+    cpu                1150m (7%)  2100m (13%)
+    memory             546Mi (3%)  1414Mi (10%)
+priorityclass.scheduling.k8s.io/dz5-low created
+priorityclass.scheduling.k8s.io/dz5-high created
+pod/low created
+pod/low condition met
+pod/waiting created
+NAME      READY   STATUS    RESTARTS   AGE
+low       1/1     Running   0          5s
+waiting   0/1     Pending   0          4s
+  Warning  FailedScheduling  4s    default-scheduler  0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 Insufficient cpu.
+pod "waiting" deleted from dz5 namespace
+pod/high created
+pod/high condition met
+NAME                      READY   STATUS      RESTARTS   AGE
+high                      0/1     Completed   0          6s
+measure-7n4x9             0/1     Completed   0          110s
+oom-mdqqp                 0/1     OOMKilled   0          114s
+parts-0-kjq7t             0/1     Completed   0          42s
+parts-1-plrql             0/1     Completed   0          42s
+parts-2-zjrml             0/1     Completed   0          42s
+parts-3-54fsp             0/1     Completed   0          42s
+reduce-x6v7l              0/1     Completed   0          37s
+rustfs-54bd89b696-vvhjv   1/1     Running     0          85s
+single-4d9k7              0/1     Completed   0          85s
+85s         Normal    ExternalProvisioning    persistentvolumeclaim/rustfs   Waiting for a volume to be created either by the external provisioner 'rancher.io/local-path' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+85s         Normal    WaitForFirstConsumer    persistentvolumeclaim/rustfs   waiting for first consumer to be created before binding
+11s         Normal    Scheduled               pod/low                        Successfully assigned dz5/low to vk-dz5-control-plane
+10s         Normal    Started                 pod/low                        Container started
+10s         Normal    Created                 pod/low                        Container created
+10s         Normal    Pulled                  pod/low                        Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+10s         Warning   FailedScheduling        pod/waiting                    0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 Insufficient cpu.
+6s          Normal    Preempted               pod/low                        Preempted by pod 6f39f4f7-7b29-4ba5-818f-6f196bcd94c9 on node vk-dz5-control-plane
+6s          Normal    Killing                 pod/low                        Stopping container pairs
+6s          Warning   FailedScheduling        pod/high                       0/1 nodes are available: 1 Insufficient cpu.
+4s          Normal    Scheduled               pod/high                       Successfully assigned dz5/high to vk-dz5-control-plane
+3s          Normal    Started                 pod/high                       Container started
+3s          Normal    Created                 pod/high                       Container created
+3s          Normal    Pulled                  pod/high                       Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+rows=10257 php=57
+pairs=950 total=1987 full_match=True top10_match=True
+git,php,25
+laravel,php,23
+mysql,php,23
+javascript,php,17
+docker,php,13
+git,laravel,13
+laravel,mysql,13
+linux,php,13
+php,postgresql,13
+php,symfony,13
+seconds=0.262 peak_bytes=30216192 peak_MiB=28.82
+

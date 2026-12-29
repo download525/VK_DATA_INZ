@@ -1,0 +1,2 @@
+NAME           PHASE       REASON      EXIT
+reduce-x6v7l   Succeeded   Completed   0

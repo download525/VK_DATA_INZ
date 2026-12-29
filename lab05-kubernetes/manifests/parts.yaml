@@ -1,0 +1,23 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: parts
+  namespace: dz5
+spec:
+  backoffLimit: 0
+  completions: 4
+  parallelism: 4
+  completionMode: Indexed
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: pairs
+          image: vk-pairs:5
+          imagePullPolicy: Never
+          args: ["part"]
+          resources:
+            requests: {cpu: 250m, memory: 16Mi}
+            limits: {cpu: "1", memory: 128Mi}
+          envFrom:
+            - secretRef: {name: s3}

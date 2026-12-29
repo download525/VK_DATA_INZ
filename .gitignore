@@ -4,3 +4,4 @@ __pycache__/
 *.tmp
 lab03-mapreduce/work/
 lab04-zookeeper/work/
+lab05-kubernetes/work/

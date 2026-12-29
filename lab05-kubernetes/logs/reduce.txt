@@ -1,0 +1,12 @@
+pairs=950 total=1987 full_match=True top10_match=True
+git,php,25
+laravel,php,23
+mysql,php,23
+javascript,php,17
+docker,php,13
+git,laravel,13
+laravel,mysql,13
+linux,php,13
+php,postgresql,13
+php,symfony,13
+seconds=0.124 peak_bytes=46653440 peak_MiB=44.49

@@ -1,0 +1,16 @@
+[pod/parts-fit-3-7692b/pairs] index=3 range=bytes=27076831-38190404
+[pod/parts-fit-3-7692b/pairs] rows=2565 php=12
+[pod/parts-fit-3-7692b/pairs] pairs=402 total=532
+[pod/parts-fit-3-7692b/pairs] seconds=0.411 peak_bytes=46538752 peak_MiB=44.38
+[pod/parts-fit-0-tqdbt/pairs] index=0 range=bytes=179-6179701
+[pod/parts-fit-0-tqdbt/pairs] rows=2564 php=15
+[pod/parts-fit-0-tqdbt/pairs] pairs=315 total=410
+[pod/parts-fit-0-tqdbt/pairs] seconds=0.320 peak_bytes=48295936 peak_MiB=46.06
+[pod/parts-fit-1-rms4j/pairs] index=1 range=bytes=6179702-15830165
+[pod/parts-fit-1-rms4j/pairs] rows=2564 php=17
+[pod/parts-fit-1-rms4j/pairs] pairs=397 total=540
+[pod/parts-fit-1-rms4j/pairs] seconds=0.408 peak_bytes=46231552 peak_MiB=44.09
+[pod/parts-fit-2-nt255/pairs] index=2 range=bytes=15830166-27076830
+[pod/parts-fit-2-nt255/pairs] rows=2564 php=13
+[pod/parts-fit-2-nt255/pairs] pairs=361 total=505
+[pod/parts-fit-2-nt255/pairs] seconds=0.450 peak_bytes=46260224 peak_MiB=44.12

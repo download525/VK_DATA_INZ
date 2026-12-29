@@ -1,0 +1,4 @@
+parts-fit-0-tqdbt {"limits":{"cpu":"1","memory":"64Mi"},"requests":{"cpu":"250m","memory":"16Mi"}}
+parts-fit-1-rms4j {"limits":{"cpu":"1","memory":"64Mi"},"requests":{"cpu":"250m","memory":"16Mi"}}
+parts-fit-2-nt255 {"limits":{"cpu":"1","memory":"64Mi"},"requests":{"cpu":"250m","memory":"16Mi"}}
+parts-fit-3-7692b {"limits":{"cpu":"1","memory":"64Mi"},"requests":{"cpu":"250m","memory":"16Mi"}}

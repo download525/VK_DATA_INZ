@@ -1,0 +1,10 @@
+NAMESPACE            NAME                                           READY   STATUS    RESTARTS   AGE
+kube-system          coredns-7d764666f9-qbvj6                       1/1     Running   0          69s
+kube-system          coredns-7d764666f9-xs7vf                       1/1     Running   0          69s
+kube-system          etcd-vk-dz5-control-plane                      1/1     Running   0          75s
+kube-system          kindnet-lxx9g                                  1/1     Running   0          69s
+kube-system          kube-apiserver-vk-dz5-control-plane            1/1     Running   0          75s
+kube-system          kube-controller-manager-vk-dz5-control-plane   1/1     Running   0          75s
+kube-system          kube-proxy-w5d2n                               1/1     Running   0          69s
+kube-system          kube-scheduler-vk-dz5-control-plane            1/1     Running   0          75s
+local-path-storage   local-path-provisioner-67b8995b4b-6286c        1/1     Running   0          69s

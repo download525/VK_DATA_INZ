@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Pod
+metadata: {name: first, namespace: dz5-quota}
+spec:
+  restartPolicy: Never
+  terminationGracePeriodSeconds: 1
+  containers:
+    - name: pairs
+      image: vk-pairs:5
+      imagePullPolicy: Never
+      command: ["/bin/sh", "-c", "sleep 120 && exec python -u job.py single"]
+      resources:
+        requests: {cpu: "300m", memory: 32Mi}
+        limits: {cpu: "300m", memory: 64Mi}
+      volumeMounts:
+        - {name: input, mountPath: /input, readOnly: true}
+  volumes:
+    - name: input
+      hostPath: {path: /data/dz5, type: Directory}

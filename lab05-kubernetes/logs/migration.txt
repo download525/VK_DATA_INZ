@@ -1,0 +1,9 @@
+s3://vacancies/jobs.csv bytes=38190405 identical=True
+s3://vacancies/job1.json bytes=3670 identical=True
+s3://vacancies/job2.json bytes=5139 identical=True
+s3://hh-lake/results/PHP/skills2.json bytes=31470 identical=True
+s3://hh-lake/raw/jobs.csv bytes=38190405 identical=True
+index=0 bytes=179-6179701 rows=2564
+index=1 bytes=6179702-15830165 rows=2564
+index=2 bytes=15830166-27076830 rows=2564
+index=3 bytes=27076831-38190404 rows=2565

@@ -1,0 +1,8 @@
+NAME         STATUS     COMPLETIONS   DURATION   AGE     CONTAINERS   IMAGES       SELECTOR
+measure      Complete   1/1           4s         2m47s   pairs        vk-pairs:5   batch.kubernetes.io/controller-uid=8b0e21cb-f30a-487b-8da2-1e9d46927951
+oom          Failed     0/1           2m51s      2m51s   pairs        vk-pairs:5   batch.kubernetes.io/controller-uid=36f456e2-6c05-4c96-a156-d2dbc6e02338
+parts        Complete   4/4           4s         99s     pairs        vk-pairs:5   batch.kubernetes.io/controller-uid=a012972f-d408-44bc-919b-080052bb6aba
+parts-fit    Complete   4/4           4s         10s     pairs        vk-pairs:5   batch.kubernetes.io/controller-uid=f9c95983-0d99-4a0a-a1c8-3966cfb3d690
+reduce       Complete   1/1           3s         94s     pairs        vk-pairs:5   batch.kubernetes.io/controller-uid=0b39b22a-5f76-44a1-9ac9-ff01ddf4d7c9
+reduce-fit   Complete   1/1           5s         5s      pairs        vk-pairs:5   batch.kubernetes.io/controller-uid=c3458050-9a1d-4766-a50f-823853fc4ede
+single       Complete   1/1           3s         2m22s   pairs        vk-pairs:5   batch.kubernetes.io/controller-uid=5597bdd7-da0d-4ed5-981a-fcfcd445b9b5

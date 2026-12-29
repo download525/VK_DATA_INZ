@@ -1,0 +1,95 @@
+LAST SEEN   TYPE      REASON                  OBJECT                         MESSAGE
+3m6s        Normal    SuccessfulCreate        job/oom                        Created pod: oom-mdqqp
+3m6s        Normal    Started                 pod/oom-mdqqp                  Container started
+3m6s        Normal    Created                 pod/oom-mdqqp                  Container created
+3m6s        Normal    Pulled                  pod/oom-mdqqp                  Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+3m6s        Normal    Scheduled               pod/oom-mdqqp                  Successfully assigned dz5/oom-mdqqp to vk-dz5-control-plane
+3m2s        Warning   BackoffLimitExceeded    job/oom                        Job has reached the specified backoff limit
+3m2s        Normal    SuccessfulCreate        job/measure                    Created pod: measure-7n4x9
+3m2s        Normal    Scheduled               pod/measure-7n4x9              Successfully assigned dz5/measure-7n4x9 to vk-dz5-control-plane
+3m1s        Normal    Pulled                  pod/measure-7n4x9              Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+3m1s        Normal    Started                 pod/measure-7n4x9              Container started
+3m1s        Normal    Created                 pod/measure-7n4x9              Container created
+2m58s       Normal    Completed               job/measure                    Job completed
+2m37s       Normal    ScalingReplicaSet       deployment/rustfs              Scaled up replica set rustfs-54bd89b696 from 0 to 1
+2m37s       Normal    WaitForFirstConsumer    persistentvolumeclaim/rustfs   waiting for first consumer to be created before binding
+2m37s       Normal    SuccessfulCreate        job/single                     Created pod: single-4d9k7
+2m37s       Normal    SuccessfulCreate        replicaset/rustfs-54bd89b696   Created pod: rustfs-54bd89b696-vvhjv
+2m37s       Normal    Scheduled               pod/single-4d9k7               Successfully assigned dz5/single-4d9k7 to vk-dz5-control-plane
+2m37s       Normal    Provisioning            persistentvolumeclaim/rustfs   External provisioner is provisioning volume for claim "dz5/rustfs"
+2m37s       Normal    ExternalProvisioning    persistentvolumeclaim/rustfs   Waiting for a volume to be created either by the external provisioner 'rancher.io/local-path' or manually by the system administrator. If volume creation is delayed, please verify that the provisioner is running and correctly registered.
+2m36s       Normal    Started                 pod/single-4d9k7               Container started
+2m36s       Normal    Created                 pod/single-4d9k7               Container created
+2m36s       Normal    Pulled                  pod/single-4d9k7               Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+2m34s       Normal    ProvisioningSucceeded   persistentvolumeclaim/rustfs   Successfully provisioned volume pvc-f2e5e868-aeaf-4f87-9079-8892a51d6567
+2m34s       Normal    Completed               job/single                     Job completed
+2m33s       Normal    Scheduled               pod/rustfs-54bd89b696-vvhjv    Successfully assigned dz5/rustfs-54bd89b696-vvhjv to vk-dz5-control-plane
+2m32s       Normal    Pulled                  pod/rustfs-54bd89b696-vvhjv    Container image "vk-rustfs:1.1.0" already present on machine and can be accessed by the pod
+2m32s       Normal    Created                 pod/rustfs-54bd89b696-vvhjv    Container created
+2m32s       Normal    Started                 pod/rustfs-54bd89b696-vvhjv    Container started
+114s        Normal    SuccessfulCreate        job/parts                      Created pod: parts-2-zjrml
+114s        Normal    SuccessfulCreate        job/parts                      Created pod: parts-3-54fsp
+114s        Normal    Scheduled               pod/parts-1-plrql              Successfully assigned dz5/parts-1-plrql to vk-dz5-control-plane
+114s        Normal    Scheduled               pod/parts-2-zjrml              Successfully assigned dz5/parts-2-zjrml to vk-dz5-control-plane
+114s        Normal    Scheduled               pod/parts-0-kjq7t              Successfully assigned dz5/parts-0-kjq7t to vk-dz5-control-plane
+114s        Normal    SuccessfulCreate        job/parts                      Created pod: parts-1-plrql
+114s        Normal    SuccessfulCreate        job/parts                      Created pod: parts-0-kjq7t
+114s        Normal    Scheduled               pod/parts-3-54fsp              Successfully assigned dz5/parts-3-54fsp to vk-dz5-control-plane
+113s        Normal    Pulled                  pod/parts-1-plrql              Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+113s        Normal    Started                 pod/parts-1-plrql              Container started
+113s        Normal    Started                 pod/parts-3-54fsp              Container started
+113s        Normal    Created                 pod/parts-3-54fsp              Container created
+113s        Normal    Pulled                  pod/parts-0-kjq7t              Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+113s        Normal    Pulled                  pod/parts-3-54fsp              Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+113s        Normal    Started                 pod/parts-2-zjrml              Container started
+113s        Normal    Created                 pod/parts-0-kjq7t              Container created
+113s        Normal    Created                 pod/parts-2-zjrml              Container created
+113s        Normal    Started                 pod/parts-0-kjq7t              Container started
+113s        Normal    Pulled                  pod/parts-2-zjrml              Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+113s        Normal    Created                 pod/parts-1-plrql              Container created
+110s        Normal    Completed               job/parts                      Job completed
+109s        Normal    Started                 pod/reduce-x6v7l               Container started
+109s        Normal    Created                 pod/reduce-x6v7l               Container created
+109s        Normal    SuccessfulCreate        job/reduce                     Created pod: reduce-x6v7l
+109s        Normal    Pulled                  pod/reduce-x6v7l               Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+109s        Normal    Scheduled               pod/reduce-x6v7l               Successfully assigned dz5/reduce-x6v7l to vk-dz5-control-plane
+106s        Normal    Completed               job/reduce                     Job completed
+83s         Normal    Scheduled               pod/low                        Successfully assigned dz5/low to vk-dz5-control-plane
+82s         Normal    Started                 pod/low                        Container started
+82s         Normal    Pulled                  pod/low                        Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+82s         Normal    Created                 pod/low                        Container created
+82s         Warning   FailedScheduling        pod/waiting                    0/1 nodes are available: 1 Insufficient cpu. no new claims to deallocate, preemption: 0/1 nodes are available: 1 Insufficient cpu.
+78s         Warning   FailedScheduling        pod/high                       0/1 nodes are available: 1 Insufficient cpu.
+78s         Normal    Preempted               pod/low                        Preempted by pod 6f39f4f7-7b29-4ba5-818f-6f196bcd94c9 on node vk-dz5-control-plane
+78s         Normal    Killing                 pod/low                        Stopping container pairs
+76s         Normal    Scheduled               pod/high                       Successfully assigned dz5/high to vk-dz5-control-plane
+75s         Normal    Pulled                  pod/high                       Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+75s         Normal    Started                 pod/high                       Container started
+75s         Normal    Created                 pod/high                       Container created
+25s         Normal    Scheduled               pod/parts-fit-0-tqdbt          Successfully assigned dz5/parts-fit-0-tqdbt to vk-dz5-control-plane
+25s         Normal    Scheduled               pod/parts-fit-2-nt255          Successfully assigned dz5/parts-fit-2-nt255 to vk-dz5-control-plane
+25s         Normal    SuccessfulCreate        job/parts-fit                  Created pod: parts-fit-3-7692b
+25s         Normal    SuccessfulCreate        job/parts-fit                  Created pod: parts-fit-2-nt255
+25s         Normal    SuccessfulCreate        job/parts-fit                  Created pod: parts-fit-1-rms4j
+25s         Normal    SuccessfulCreate        job/parts-fit                  Created pod: parts-fit-0-tqdbt
+25s         Normal    Scheduled               pod/parts-fit-1-rms4j          Successfully assigned dz5/parts-fit-1-rms4j to vk-dz5-control-plane
+25s         Normal    Scheduled               pod/parts-fit-3-7692b          Successfully assigned dz5/parts-fit-3-7692b to vk-dz5-control-plane
+24s         Normal    Created                 pod/parts-fit-1-rms4j          Container created
+24s         Normal    Pulled                  pod/parts-fit-2-nt255          Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+24s         Normal    Pulled                  pod/parts-fit-0-tqdbt          Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+24s         Normal    Created                 pod/parts-fit-0-tqdbt          Container created
+24s         Normal    Started                 pod/parts-fit-0-tqdbt          Container started
+24s         Normal    Pulled                  pod/parts-fit-1-rms4j          Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+24s         Normal    Started                 pod/parts-fit-1-rms4j          Container started
+24s         Normal    Created                 pod/parts-fit-2-nt255          Container created
+24s         Normal    Started                 pod/parts-fit-3-7692b          Container started
+24s         Normal    Created                 pod/parts-fit-3-7692b          Container created
+24s         Normal    Pulled                  pod/parts-fit-3-7692b          Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+24s         Normal    Started                 pod/parts-fit-2-nt255          Container started
+20s         Normal    Completed               job/parts-fit                  Job completed
+20s         Normal    Scheduled               pod/reduce-fit-86bww           Successfully assigned dz5/reduce-fit-86bww to vk-dz5-control-plane
+20s         Normal    SuccessfulCreate        job/reduce-fit                 Created pod: reduce-fit-86bww
+19s         Normal    Pulled                  pod/reduce-fit-86bww           Container image "vk-pairs:5" already present on machine and can be accessed by the pod
+19s         Normal    Created                 pod/reduce-fit-86bww           Container created
+19s         Normal    Started                 pod/reduce-fit-86bww           Container started
+15s         Normal    Completed               job/reduce-fit                 Job completed

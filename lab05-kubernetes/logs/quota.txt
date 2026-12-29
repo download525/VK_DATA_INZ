@@ -1,0 +1,30 @@
+namespace/dz5-quota created
+resourcequota/cpu-budget created
+pod/first created
+pod/first condition met
+Name:         cpu-budget
+Namespace:    dz5-quota
+Resource      Used  Hard
+--------      ----  ----
+requests.cpu  300m  500m
+Error from server (Forbidden): error when creating "manifests/second.yaml": pods "second" is forbidden: exceeded quota: cpu-budget, requested: requests.cpu=300m, used: requests.cpu=300m, limited: requests.cpu=500m
+NAME    READY   STATUS    RESTARTS   AGE
+first   1/1     Running   0          2s
+pod "first" deleted from dz5-quota namespace
+pod/second created
+pod/second condition met
+NAME     READY   STATUS      RESTARTS   AGE
+second   0/1     Completed   0          4s
+rows=10257 php=57
+pairs=950 total=1987 full_match=True top10_match=True
+git,php,25
+laravel,php,23
+mysql,php,23
+javascript,php,17
+docker,php,13
+git,laravel,13
+laravel,mysql,13
+linux,php,13
+php,postgresql,13
+php,symfony,13
+seconds=0.812 peak_bytes=29700096 peak_MiB=28.32
