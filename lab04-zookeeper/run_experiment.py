@@ -5,12 +5,13 @@ import subprocess
 import sys
 import time
 from datetime import datetime
-from pathlib import Path
 
 import psutil
 from kazoo.client import KazooClient
 
-from coordinator import HOSTS, BUCKET, REFERENCE, connect, unpack
+from coordinator import HOSTS, log_path
+from pairs import REFERENCE, unpack
+from storage import BUCKET, connect
 
 
 def wait_log(path, pattern, child):
@@ -38,7 +39,7 @@ def trial(zk, flag):
     def launch(name):
         child = subprocess.Popen([sys.executable, "coordinator.py", root, name],
                                  env=dict(os.environ, FENCING=str(flag)))
-        return child, Path(f"logs/{run}-{name}.log")
+        return child, log_path(root, name)
 
     a, first = launch("A")
     pid = int(wait_log(first, r"ready pid=(\d+)", a))

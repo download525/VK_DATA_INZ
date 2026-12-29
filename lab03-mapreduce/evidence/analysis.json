@@ -1,0 +1,1341 @@
+{
+  "skilled": 48,
+  "segment": "PHP",
+  "jobs": 57,
+  "paid": 36,
+  "median": 150000.0,
+  "regions": [
+    {
+      "city": "Москва",
+      "jobs": 31,
+      "paid": 19,
+      "median": 195000.0,
+      "skilled": 24,
+      "top": [
+        [
+          [
+            [
+              "php"
+            ],
+            23
+          ],
+          [
+            [
+              "mysql"
+            ],
+            12
+          ],
+          [
+            [
+              "git"
+            ],
+            12
+          ]
+        ],
+        [
+          [
+            [
+              "mysql",
+              "php"
+            ],
+            12
+          ],
+          [
+            [
+              "git",
+              "php"
+            ],
+            12
+          ],
+          [
+            [
+              "php",
+              "symfony"
+            ],
+            11
+          ]
+        ],
+        [
+          [
+            [
+              "git",
+              "php",
+              "symfony"
+            ],
+            8
+          ],
+          [
+            [
+              "laravel",
+              "mysql",
+              "php"
+            ],
+            6
+          ],
+          [
+            [
+              "git",
+              "php",
+              "sql"
+            ],
+            6
+          ]
+        ]
+      ]
+    },
+    {
+      "city": "Санкт-Петербург",
+      "jobs": 10,
+      "paid": 6,
+      "median": 140000.0,
+      "skilled": 9,
+      "top": [
+        [
+          [
+            [
+              "php"
+            ],
+            9
+          ],
+          [
+            [
+              "git"
+            ],
+            5
+          ],
+          [
+            [
+              "laravel"
+            ],
+            4
+          ]
+        ],
+        [
+          [
+            [
+              "git",
+              "php"
+            ],
+            5
+          ],
+          [
+            [
+              "laravel",
+              "php"
+            ],
+            4
+          ],
+          [
+            [
+              "php",
+              "react"
+            ],
+            4
+          ]
+        ],
+        [
+          [
+            [
+              "css",
+              "javascript",
+              "php"
+            ],
+            4
+          ],
+          [
+            [
+              "1с-битрикс",
+              "css",
+              "javascript"
+            ],
+            3
+          ],
+          [
+            [
+              "1с-битрикс",
+              "css",
+              "php"
+            ],
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "city": "Новосибирск",
+      "jobs": 3,
+      "paid": 3,
+      "median": 90000.0,
+      "skilled": 3,
+      "top": [
+        [
+          [
+            [
+              "1с-битрикс"
+            ],
+            3
+          ],
+          [
+            [
+              "html"
+            ],
+            3
+          ],
+          [
+            [
+              "javascript"
+            ],
+            3
+          ]
+        ],
+        [
+          [
+            [
+              "1с-битрикс",
+              "html"
+            ],
+            3
+          ],
+          [
+            [
+              "1с-битрикс",
+              "javascript"
+            ],
+            3
+          ],
+          [
+            [
+              "1с-битрикс",
+              "laravel"
+            ],
+            3
+          ]
+        ],
+        [
+          [
+            [
+              "1с-битрикс",
+              "html",
+              "javascript"
+            ],
+            3
+          ],
+          [
+            [
+              "1с-битрикс",
+              "html",
+              "laravel"
+            ],
+            3
+          ],
+          [
+            [
+              "1с-битрикс",
+              "html",
+              "mysql"
+            ],
+            3
+          ]
+        ]
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "stack": [
+        "git",
+        "jquery"
+      ],
+      "base": [
+        "git"
+      ],
+      "base_n": 15,
+      "n": 6,
+      "before": 200000.0,
+      "after": 120000.0,
+      "delta": -80000.0
+    },
+    {
+      "stack": [
+        "git",
+        "jquery",
+        "php"
+      ],
+      "base": [
+        "git",
+        "php"
+      ],
+      "base_n": 15,
+      "n": 6,
+      "before": 200000.0,
+      "after": 120000.0,
+      "delta": -80000.0
+    },
+    {
+      "stack": [
+        "git",
+        "rest"
+      ],
+      "base": [
+        "git"
+      ],
+      "base_n": 15,
+      "n": 5,
+      "before": 200000.0,
+      "after": 130000.0,
+      "delta": -70000.0
+    },
+    {
+      "stack": [
+        "git",
+        "php",
+        "rest"
+      ],
+      "base": [
+        "git",
+        "php"
+      ],
+      "base_n": 15,
+      "n": 5,
+      "before": 200000.0,
+      "after": 130000.0,
+      "delta": -70000.0
+    },
+    {
+      "stack": [
+        "1с-битрикс",
+        "php"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 7,
+      "before": 150000.0,
+      "after": 90000.0,
+      "delta": -60000.0
+    },
+    {
+      "stack": [
+        "html",
+        "php"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 7,
+      "before": 150000.0,
+      "after": 92500.0,
+      "delta": -57500.0
+    },
+    {
+      "stack": [
+        "jquery",
+        "php"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 9,
+      "before": 150000.0,
+      "after": 92500.0,
+      "delta": -57500.0
+    },
+    {
+      "stack": [
+        "css",
+        "php"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 5,
+      "before": 150000.0,
+      "after": 97500.0,
+      "delta": -52500.0
+    },
+    {
+      "stack": [
+        "git",
+        "javascript"
+      ],
+      "base": [
+        "git"
+      ],
+      "base_n": 15,
+      "n": 7,
+      "before": 200000.0,
+      "after": 147500.0,
+      "delta": -52500.0
+    },
+    {
+      "stack": [
+        "git",
+        "mysql"
+      ],
+      "base": [
+        "git"
+      ],
+      "base_n": 15,
+      "n": 9,
+      "before": 200000.0,
+      "after": 147500.0,
+      "delta": -52500.0
+    },
+    {
+      "stack": [
+        "git",
+        "javascript",
+        "php"
+      ],
+      "base": [
+        "git",
+        "php"
+      ],
+      "base_n": 15,
+      "n": 7,
+      "before": 200000.0,
+      "after": 147500.0,
+      "delta": -52500.0
+    },
+    {
+      "stack": [
+        "git",
+        "mysql",
+        "php"
+      ],
+      "base": [
+        "git",
+        "php"
+      ],
+      "base_n": 15,
+      "n": 9,
+      "before": 200000.0,
+      "after": 147500.0,
+      "delta": -52500.0
+    },
+    {
+      "stack": [
+        "git",
+        "laravel"
+      ],
+      "base": [
+        "git"
+      ],
+      "base_n": 15,
+      "n": 7,
+      "before": 200000.0,
+      "after": 147500.0,
+      "delta": -52500.0
+    },
+    {
+      "stack": [
+        "git",
+        "laravel",
+        "php"
+      ],
+      "base": [
+        "git",
+        "php"
+      ],
+      "base_n": 15,
+      "n": 7,
+      "before": 200000.0,
+      "after": 147500.0,
+      "delta": -52500.0
+    },
+    {
+      "stack": [
+        "1с-битрикс",
+        "mysql"
+      ],
+      "base": [
+        "mysql"
+      ],
+      "base_n": 18,
+      "n": 5,
+      "before": 138750.0,
+      "after": 90000.0,
+      "delta": -48750.0
+    },
+    {
+      "stack": [
+        "1с-битрикс",
+        "mysql",
+        "php"
+      ],
+      "base": [
+        "mysql",
+        "php"
+      ],
+      "base_n": 18,
+      "n": 5,
+      "before": 138750.0,
+      "after": 90000.0,
+      "delta": -48750.0
+    },
+    {
+      "stack": [
+        "jquery",
+        "mysql"
+      ],
+      "base": [
+        "mysql"
+      ],
+      "base_n": 18,
+      "n": 7,
+      "before": 138750.0,
+      "after": 92500.0,
+      "delta": -46250.0
+    },
+    {
+      "stack": [
+        "jquery",
+        "mysql",
+        "php"
+      ],
+      "base": [
+        "mysql",
+        "php"
+      ],
+      "base_n": 18,
+      "n": 7,
+      "before": 138750.0,
+      "after": 92500.0,
+      "delta": -46250.0
+    },
+    {
+      "stack": [
+        "html5",
+        "php"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 5,
+      "before": 150000.0,
+      "after": 112500.0,
+      "delta": -37500.0
+    },
+    {
+      "stack": [
+        "docker",
+        "git"
+      ],
+      "base": [
+        "git"
+      ],
+      "base_n": 15,
+      "n": 6,
+      "before": 200000.0,
+      "after": 165000.0,
+      "delta": -35000.0
+    },
+    {
+      "stack": [
+        "docker",
+        "git",
+        "php"
+      ],
+      "base": [
+        "git",
+        "php"
+      ],
+      "base_n": 15,
+      "n": 6,
+      "before": 200000.0,
+      "after": 165000.0,
+      "delta": -35000.0
+    },
+    {
+      "stack": [
+        "1с-битрикс",
+        "javascript"
+      ],
+      "base": [
+        "javascript"
+      ],
+      "base_n": 10,
+      "n": 5,
+      "before": 122500.0,
+      "after": 90000.0,
+      "delta": -32500.0
+    },
+    {
+      "stack": [
+        "html",
+        "javascript"
+      ],
+      "base": [
+        "javascript"
+      ],
+      "base_n": 10,
+      "n": 5,
+      "before": 122500.0,
+      "after": 90000.0,
+      "delta": -32500.0
+    },
+    {
+      "stack": [
+        "1с-битрикс",
+        "javascript",
+        "php"
+      ],
+      "base": [
+        "javascript",
+        "php"
+      ],
+      "base_n": 10,
+      "n": 5,
+      "before": 122500.0,
+      "after": 90000.0,
+      "delta": -32500.0
+    },
+    {
+      "stack": [
+        "html",
+        "javascript",
+        "php"
+      ],
+      "base": [
+        "javascript",
+        "php"
+      ],
+      "base_n": 10,
+      "n": 5,
+      "before": 122500.0,
+      "after": 90000.0,
+      "delta": -32500.0
+    },
+    {
+      "stack": [
+        "javascript",
+        "php"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 10,
+      "before": 150000.0,
+      "after": 122500.0,
+      "delta": -27500.0
+    },
+    {
+      "stack": [
+        "laravel",
+        "mysql"
+      ],
+      "base": [
+        "laravel"
+      ],
+      "base_n": 13,
+      "n": 9,
+      "before": 150000.0,
+      "after": 130000.0,
+      "delta": -20000.0
+    },
+    {
+      "stack": [
+        "laravel",
+        "mysql",
+        "php"
+      ],
+      "base": [
+        "laravel",
+        "php"
+      ],
+      "base_n": 13,
+      "n": 9,
+      "before": 150000.0,
+      "after": 130000.0,
+      "delta": -20000.0
+    },
+    {
+      "stack": [
+        "php",
+        "rest"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 5,
+      "before": 150000.0,
+      "after": 130000.0,
+      "delta": -20000.0
+    },
+    {
+      "stack": [
+        "javascript",
+        "mysql"
+      ],
+      "base": [
+        "mysql"
+      ],
+      "base_n": 18,
+      "n": 8,
+      "before": 138750.0,
+      "after": 122500.0,
+      "delta": -16250.0
+    },
+    {
+      "stack": [
+        "javascript",
+        "mysql",
+        "php"
+      ],
+      "base": [
+        "mysql",
+        "php"
+      ],
+      "base_n": 18,
+      "n": 8,
+      "before": 138750.0,
+      "after": 122500.0,
+      "delta": -16250.0
+    },
+    {
+      "stack": [
+        "mysql",
+        "php"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 18,
+      "before": 150000.0,
+      "after": 138750.0,
+      "delta": -11250.0
+    },
+    {
+      "stack": [
+        "php",
+        "rest api"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 6,
+      "before": 150000.0,
+      "after": 148750.0,
+      "delta": -1250.0
+    },
+    {
+      "stack": [
+        "1с-битрикс",
+        "html"
+      ],
+      "base": [
+        "1с-битрикс"
+      ],
+      "base_n": 7,
+      "n": 5,
+      "before": 90000.0,
+      "after": 90000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "css",
+        "html"
+      ],
+      "base": [
+        "css"
+      ],
+      "base_n": 5,
+      "n": 5,
+      "before": 97500.0,
+      "after": 97500.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "laravel",
+        "php"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 13,
+      "before": 150000.0,
+      "after": 150000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "1с-битрикс",
+        "html",
+        "javascript"
+      ],
+      "base": [
+        "1с-битрикс",
+        "javascript"
+      ],
+      "base_n": 5,
+      "n": 5,
+      "before": 90000.0,
+      "after": 90000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "1с-битрикс",
+        "html",
+        "php"
+      ],
+      "base": [
+        "1с-битрикс",
+        "php"
+      ],
+      "base_n": 7,
+      "n": 5,
+      "before": 90000.0,
+      "after": 90000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "css",
+        "html",
+        "php"
+      ],
+      "base": [
+        "css",
+        "php"
+      ],
+      "base_n": 5,
+      "n": 5,
+      "before": 97500.0,
+      "after": 97500.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "sql",
+        "symfony"
+      ],
+      "base": [
+        "symfony"
+      ],
+      "base_n": 7,
+      "n": 5,
+      "before": 300000.0,
+      "after": 300000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "git",
+        "javascript",
+        "jquery"
+      ],
+      "base": [
+        "git",
+        "javascript"
+      ],
+      "base_n": 7,
+      "n": 5,
+      "before": 147500.0,
+      "after": 147500.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "git",
+        "jquery",
+        "mysql"
+      ],
+      "base": [
+        "git",
+        "mysql"
+      ],
+      "base_n": 9,
+      "n": 5,
+      "before": 147500.0,
+      "after": 147500.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "git",
+        "sql",
+        "symfony"
+      ],
+      "base": [
+        "git",
+        "symfony"
+      ],
+      "base_n": 6,
+      "n": 5,
+      "before": 300000.0,
+      "after": 300000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "php",
+        "sql",
+        "symfony"
+      ],
+      "base": [
+        "php",
+        "symfony"
+      ],
+      "base_n": 7,
+      "n": 5,
+      "before": 300000.0,
+      "after": 300000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "php",
+        "веб-программирование"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 5,
+      "before": 150000.0,
+      "after": 150000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "php",
+        "разработка по"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 5,
+      "before": 150000.0,
+      "after": 150000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "api",
+        "php"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 7,
+      "before": 150000.0,
+      "after": 150000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "docker",
+        "linux"
+      ],
+      "base": [
+        "docker"
+      ],
+      "base_n": 7,
+      "n": 5,
+      "before": 185000.0,
+      "after": 185000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "php",
+        "postgresql"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 6,
+      "before": 150000.0,
+      "after": 150000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "docker",
+        "linux",
+        "php"
+      ],
+      "base": [
+        "docker",
+        "php"
+      ],
+      "base_n": 7,
+      "n": 5,
+      "before": 185000.0,
+      "after": 185000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "api",
+        "laravel"
+      ],
+      "base": [
+        "laravel"
+      ],
+      "base_n": 13,
+      "n": 5,
+      "before": 150000.0,
+      "after": 150000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "api",
+        "laravel",
+        "php"
+      ],
+      "base": [
+        "laravel",
+        "php"
+      ],
+      "base_n": 13,
+      "n": 5,
+      "before": 150000.0,
+      "after": 150000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "laravel",
+        "redis"
+      ],
+      "base": [
+        "laravel"
+      ],
+      "base_n": 13,
+      "n": 5,
+      "before": 150000.0,
+      "after": 150000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "php",
+        "redis"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 5,
+      "before": 150000.0,
+      "after": 150000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "laravel",
+        "php",
+        "redis"
+      ],
+      "base": [
+        "laravel",
+        "php"
+      ],
+      "base_n": 13,
+      "n": 5,
+      "before": 150000.0,
+      "after": 150000.0,
+      "delta": 0.0
+    },
+    {
+      "stack": [
+        "mysql",
+        "sql"
+      ],
+      "base": [
+        "mysql"
+      ],
+      "base_n": 18,
+      "n": 5,
+      "before": 138750.0,
+      "after": 150000.0,
+      "delta": 11250.0
+    },
+    {
+      "stack": [
+        "mysql",
+        "php",
+        "sql"
+      ],
+      "base": [
+        "mysql",
+        "php"
+      ],
+      "base_n": 18,
+      "n": 5,
+      "before": 138750.0,
+      "after": 150000.0,
+      "delta": 11250.0
+    },
+    {
+      "stack": [
+        "mysql",
+        "redis"
+      ],
+      "base": [
+        "mysql"
+      ],
+      "base_n": 18,
+      "n": 5,
+      "before": 138750.0,
+      "after": 150000.0,
+      "delta": 11250.0
+    },
+    {
+      "stack": [
+        "mysql",
+        "php",
+        "redis"
+      ],
+      "base": [
+        "mysql",
+        "php"
+      ],
+      "base_n": 18,
+      "n": 5,
+      "before": 138750.0,
+      "after": 150000.0,
+      "delta": 11250.0
+    },
+    {
+      "stack": [
+        "linux",
+        "php"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 8,
+      "before": 150000.0,
+      "after": 167500.0,
+      "delta": 17500.0
+    },
+    {
+      "stack": [
+        "laravel",
+        "mysql",
+        "redis"
+      ],
+      "base": [
+        "laravel",
+        "mysql"
+      ],
+      "base_n": 9,
+      "n": 5,
+      "before": 130000.0,
+      "after": 150000.0,
+      "delta": 20000.0
+    },
+    {
+      "stack": [
+        "laravel",
+        "sql"
+      ],
+      "base": [
+        "laravel"
+      ],
+      "base_n": 13,
+      "n": 6,
+      "before": 150000.0,
+      "after": 175000.0,
+      "delta": 25000.0
+    },
+    {
+      "stack": [
+        "laravel",
+        "php",
+        "sql"
+      ],
+      "base": [
+        "laravel",
+        "php"
+      ],
+      "base_n": 13,
+      "n": 6,
+      "before": 150000.0,
+      "after": 175000.0,
+      "delta": 25000.0
+    },
+    {
+      "stack": [
+        "git",
+        "javascript",
+        "mysql"
+      ],
+      "base": [
+        "git",
+        "mysql"
+      ],
+      "base_n": 9,
+      "n": 6,
+      "before": 147500.0,
+      "after": 173750.0,
+      "delta": 26250.0
+    },
+    {
+      "stack": [
+        "javascript",
+        "jquery"
+      ],
+      "base": [
+        "javascript"
+      ],
+      "base_n": 10,
+      "n": 6,
+      "before": 122500.0,
+      "after": 148750.0,
+      "delta": 26250.0
+    },
+    {
+      "stack": [
+        "javascript",
+        "jquery",
+        "php"
+      ],
+      "base": [
+        "javascript",
+        "php"
+      ],
+      "base_n": 10,
+      "n": 6,
+      "before": 122500.0,
+      "after": 148750.0,
+      "delta": 26250.0
+    },
+    {
+      "stack": [
+        "docker",
+        "php"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 7,
+      "before": 150000.0,
+      "after": 185000.0,
+      "delta": 35000.0
+    },
+    {
+      "stack": [
+        "git",
+        "php"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 15,
+      "before": 150000.0,
+      "after": 200000.0,
+      "delta": 50000.0
+    },
+    {
+      "stack": [
+        "php",
+        "sql"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 9,
+      "before": 150000.0,
+      "after": 220000.0,
+      "delta": 70000.0
+    },
+    {
+      "stack": [
+        "git",
+        "sql"
+      ],
+      "base": [
+        "git"
+      ],
+      "base_n": 15,
+      "n": 7,
+      "before": 200000.0,
+      "after": 300000.0,
+      "delta": 100000.0
+    },
+    {
+      "stack": [
+        "git",
+        "symfony"
+      ],
+      "base": [
+        "git"
+      ],
+      "base_n": 15,
+      "n": 6,
+      "before": 200000.0,
+      "after": 300000.0,
+      "delta": 100000.0
+    },
+    {
+      "stack": [
+        "git",
+        "php",
+        "sql"
+      ],
+      "base": [
+        "git",
+        "php"
+      ],
+      "base_n": 15,
+      "n": 7,
+      "before": 200000.0,
+      "after": 300000.0,
+      "delta": 100000.0
+    },
+    {
+      "stack": [
+        "git",
+        "php",
+        "symfony"
+      ],
+      "base": [
+        "git",
+        "php"
+      ],
+      "base_n": 15,
+      "n": 6,
+      "before": 200000.0,
+      "after": 300000.0,
+      "delta": 100000.0
+    },
+    {
+      "stack": [
+        "php",
+        "symfony"
+      ],
+      "base": [
+        "php"
+      ],
+      "base_n": 29,
+      "n": 7,
+      "before": 150000.0,
+      "after": 300000.0,
+      "delta": 150000.0
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+rustfs 1.1.0
+s3://hh-lake
+raw/jobs.csv                    38190405 bytes
+results/PHP/skills1.json        1719 bytes
+results/PHP/skills2.json        31470 bytes
+results/PHP/skills3.json        234916 bytes

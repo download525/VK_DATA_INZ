@@ -1,42 +1,29 @@
-import io
 import json
 import logging
 import os
 import sys
 import time
-from collections import Counter
-from itertools import batched, combinations
+from itertools import batched
 from pathlib import Path
 
 from kazoo.client import KazooClient
 from kazoo.exceptions import BadVersionError, ConnectionLoss, NodeExistsError, SessionExpiredError
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "lab03-mapreduce"))
-from mapreduce import matches, projected
-from storage import BUCKET, KEY, connect
+from pairs import REFERENCE, count_pairs, records, unpack
+from storage import BUCKET, connect
 
 HOSTS = ",".join(f"127.0.0.1:2218{i}" for i in (1, 2, 3))
-REFERENCE = "results/PHP/skills2.json"
+
+
+def log_path(root, name):
+    mode = "fencing" if root.startswith("/php-1-") else "no-fencing"
+    directory = Path("logs") / mode
+    directory.mkdir(parents=True, exist_ok=True)
+    return directory / f"{root[1:]}-{name}.log"
 
 
 def encoded(value):
     return json.dumps(value, ensure_ascii=False).encode()
-
-
-def records(s3):
-    body = s3.get_object(Bucket=BUCKET, Key=KEY)["Body"]
-    seen = set()
-    rows = []
-    with io.TextIOWrapper(io.BufferedReader(body), encoding="utf-8-sig", newline="") as stream:
-        for key, name, skills in projected(stream):
-            if key not in seen and matches(name):
-                rows.append(skills)
-            seen.add(key)
-    return rows
-
-
-def unpack(data):
-    return Counter({tuple(pair): n for pair, n in data})
 
 
 def acquire(zk, root, name):
@@ -83,9 +70,7 @@ def calculate(zk, root, name, fencing):
     for block in batched(rows[offset:], 3):
         if current:
             time.sleep(1.7)
-        for raw in block:
-            skills = sorted({s.strip().lower() for s in raw.split(",") if s.strip()})
-            counts.update(combinations(skills, 2))
+        counts.update(count_pairs(block))
         offset += len(block)
         if current:
             try:
@@ -117,7 +102,7 @@ def calculate(zk, root, name, fencing):
 
 if __name__ == "__main__":
     root, name = sys.argv[1:]
-    logging.basicConfig(filename=f"logs/{root[1:]}-{name}.log", encoding="utf-8",
+    logging.basicConfig(filename=log_path(root, name), encoding="utf-8",
                         level=logging.INFO, format="%(asctime)s %(message)s")
     logging.getLogger("kazoo").setLevel(logging.WARNING)
     client = KazooClient(hosts=HOSTS, timeout=10)

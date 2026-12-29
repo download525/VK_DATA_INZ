@@ -1,0 +1,26 @@
+s3://hh-lake/raw/jobs.csv 38190405 bytes
+chunks=21, unique vacancies=10256
+mr #1 0.681 s 70.3 MiB OK
+chunks=21, unique vacancies=10256
+fast #1 0.639 s 64.9 MiB OK
+sql #1 0.982 s 249.7 MiB OK
+chunk 1: simulated mapper failure, retry
+chunks=21, unique vacancies=10256
+retry #1 0.687 s 70.6 MiB OK
+chunks=21, unique vacancies=10256
+mr #2 0.583 s 70.2 MiB OK
+chunks=21, unique vacancies=10256
+fast #2 0.522 s 64.8 MiB OK
+sql #2 0.969 s 250.2 MiB OK
+chunks=21, unique vacancies=10256
+mr #3 0.597 s 70.0 MiB OK
+chunks=21, unique vacancies=10256
+fast #3 0.503 s 65.0 MiB OK
+sql #3 0.978 s 251.2 MiB OK
+mr medians: 0.597 70.219
+fast medians: 0.522 64.949
+sql medians: 0.978 250.211
+retry medians: 0.687 70.594
+results/PHP/skills1.json 79 404 [(['php'], 46)]
+results/PHP/skills2.json 950 1987 [(['git', 'php'], 25)]
+results/PHP/skills3.json 5234 7302 [(['git', 'laravel', 'php'], 13)]
