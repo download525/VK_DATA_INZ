@@ -1,0 +1,7 @@
+silver_stream=1012 distinct_descriptions=968 batch=150
+vacancies validated 150 end offset 150
+answers validated 150 end offset 150
+php_20261229_143108.answers rows 150 distinct 150
+missing 0 extra 0 duplicates 0
+grade {'junior': 104, 'middle': 31, 'lead': 3, 'senior': 12}
+work_format {'офис': 12, 'гибрид': 60, 'удалённо': 75, 'не указано': 3}

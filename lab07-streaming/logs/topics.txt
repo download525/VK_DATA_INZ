@@ -1,0 +1,4 @@
+Topic: answers	TopicId: QaafSSDMQlidMOp5a24MeQ	PartitionCount: 1	ReplicationFactor: 1	Configs:
+	Topic: answers	Partition: 0	Leader: 1	Replicas: 1	Isr: 1
+Topic: vacancies	TopicId: lRPHFsr_Rwu2JdeLeF-oNw	PartitionCount: 1	ReplicationFactor: 1	Configs:
+	Topic: vacancies	Partition: 0	Leader: 1	Replicas: 1	Isr: 1

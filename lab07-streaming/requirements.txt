@@ -1,0 +1,6 @@
+frida-decisions[onnx] @ https://github.com/ai-forever/FRIDA-Decisions/archive/refs/tags/v0.4.0.zip
+kafka-python==2.2.15
+pyiceberg[pyarrow,sql-sqlite]==0.10.0
+pyarrow==19.0.1
+boto3==1.40.50
+jsonschema[format]

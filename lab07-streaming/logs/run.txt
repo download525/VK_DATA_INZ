@@ -1,0 +1,26 @@
+2026-12-29T14:45:22.079901+00:00 start
+2026-12-29T14:45:35.493911+00:00 running iceberg 5 remaining 145
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+php-decision    vacancies       0          6               150             144             kafka-python-2.2.15-9293a194-308e-4b66-803a-af7a2a1205f1 /172.22.0.1     kafka-python-2.2.15
+2026-12-29T14:47:08.456504+00:00 terminated 15184 exit 15
+2026-12-29T14:47:30.005842+00:00 stopped iceberg 75 remaining 75
+Consumer group 'php-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+php-decision    vacancies       0          75              150             75              -               -               -
+2026-12-29T14:49:08.460805+00:00 restart
+2026-12-29T14:49:23.122404+00:00 resumed iceberg 80 remaining 70
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+php-decision    vacancies       0          84              150             66              kafka-python-2.2.15-7e54396c-6a7c-44b4-a890-8c8ddbf0fbc1 /172.22.0.1     kafka-python-2.2.15
+2026-12-29T14:50:55.875536+00:00 final iceberg 150 remaining 0
+Consumer group 'php-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+php-decision    vacancies       0          150             150             0               -               -               -
+2026-12-29T14:50:57.381941+00:00 final iceberg 150 remaining 0
+Consumer group 'php-iceberg' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+php-iceberg     answers         0          150             150             0               -               -               -
+active=211.59s pause=120.00s total=331.59s
+active_per_min=42.53 overall_per_min=27.14
