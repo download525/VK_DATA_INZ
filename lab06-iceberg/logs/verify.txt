@@ -1,0 +1,15 @@
+silver 57 rows
+hw3 6797015305394015187 rows 6263 checked 6263
+size 1 medians 1 max_paid 31
+size 2 medians 0 max_paid 18
+size 3 medians 0 max_paid 9
+{'size': 1, 'stack': ['php'], 'vacancies': 46, 'paid': 31, 'median_net': 130500.0}
+{'size': 2, 'stack': ['git', 'php'], 'vacancies': 25, 'paid': 17, 'median_net': None}
+{'size': 3, 'stack': ['git', 'laravel', 'php'], 'vacancies': 13, 'paid': 9, 'median_net': None}
+main 5747703566562340229 rows 6263 checked 6263
+size 1 medians 7 max_paid 31
+size 2 medians 6 max_paid 18
+size 3 medians 0 max_paid 9
+{'size': 1, 'stack': ['php'], 'vacancies': 46, 'paid': 31, 'median_net': 130500.0}
+{'size': 2, 'stack': ['git', 'php'], 'vacancies': 25, 'paid': 17, 'median_net': 152931.46}
+{'size': 3, 'stack': ['git', 'laravel', 'php'], 'vacancies': 13, 'paid': 9, 'median_net': None}

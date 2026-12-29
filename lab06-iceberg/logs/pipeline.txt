@@ -1,0 +1,62 @@
+namespace php_20261229_143108 spark 3.5.5
+bronze 10257 rows 15 string columns
+table {
+  1: id: optional string
+  2: technology: optional string
+  3: name: optional string
+  4: company: optional string
+  5: city: optional string
+  6: salary_display: optional string
+  7: salary_from: optional string
+  8: salary_to: optional string
+  9: salary_currency: optional string
+  10: experience: optional string
+  11: employment: optional string
+  12: schedule: optional string
+  13: published: optional string
+  14: key_skills: optional string
+  15: description: optional string
+}
+quality {'missing_id_title': 0, 'invalid_date': 0, 'invalid_bounds': 0, 'missing_rate': 0, 'net_out_of_range': 0, 'dirty_skills': 0, 'duplicate_id': 0}
++-------+----+----+-------+
+|  month|jobs|paid|skilled|
++-------+----+----+-------+
+|2026-01|   8|   6|      8|
+|2026-02|  10|   5|      7|
+|2026-03|  13|   9|     11|
+|2026-04|  14|   6|     11|
+|2026-05|   9|   9|      8|
+|2026-06|   3|   3|      3|
++-------+----+----+-------+
+
++---------+-------------------+-------+---------+---------+
+|       id|          published|   rate|gross_rub|  net_rub|
++---------+-------------------+-------+---------+---------+
+|131882447|2026-05-03 16:26:29|74.8014|175783.29|152931.46|
+|132897724|2026-06-03 18:15:11|72.5597| 170515.3|148348.31|
++---------+-------------------+-------+---------+---------+
+
+silver [
+  1000: month: month(4)
+]
+size=1 keys=79 total=404 top10=10/10
+size=2 keys=950 total=1987 top10=10/10
+size=3 keys=5234 total=7302 top10=10/10
+snapshot {'id': 6797015305394015187, 'parent': None, 'time': '2026-12-29T14:31:20.812000+00:00', 'operation': 'append', 'rows': '6263'}
+snapshot {'id': 1519258231570347392, 'parent': 6797015305394015187, 'time': '2026-12-29T14:31:22.032000+00:00', 'operation': 'delete', 'rows': '0'}
+snapshot {'id': 5747703566562340229, 'parent': 1519258231570347392, 'time': '2026-12-29T14:31:22.194000+00:00', 'operation': 'append', 'rows': '6263'}
+hw3 rows 6263 medians 1
+current rows 6263 medians 13
+hw3 = 6797015305394015187 current = 5747703566562340229
+size=1 keys=79 total=404 top10=10/10
+size=2 keys=950 total=1987 top10=10/10
+size=3 keys=5234 total=7302 top10=10/10
+php_20261229_143108/bronze/data/00000-0-c8389699-43fc-4474-bf86-d993f4db7694.parquet 10221674
+php_20261229_143108/gold/data/00000-0-9b7da98f-0fa2-49e8-b1eb-1455f5c4cfe0.parquet 23285
+php_20261229_143108/gold/data/00000-0-d86c6e5e-2dd9-4b6c-9a65-da4d1abb5d94.parquet 23189
+php_20261229_143108/silver/data/month=2026-01/00000-1-515c1cb7-f01c-48f0-83d0-ba51ed180670.parquet 5465
+php_20261229_143108/silver/data/month=2026-02/00000-0-515c1cb7-f01c-48f0-83d0-ba51ed180670.parquet 5460
+php_20261229_143108/silver/data/month=2026-03/00000-3-515c1cb7-f01c-48f0-83d0-ba51ed180670.parquet 5682
+php_20261229_143108/silver/data/month=2026-04/00000-2-515c1cb7-f01c-48f0-83d0-ba51ed180670.parquet 5806
+php_20261229_143108/silver/data/month=2026-05/00000-4-515c1cb7-f01c-48f0-83d0-ba51ed180670.parquet 5911
+php_20261229_143108/silver/data/month=2026-06/00000-5-515c1cb7-f01c-48f0-83d0-ba51ed180670.parquet 4950

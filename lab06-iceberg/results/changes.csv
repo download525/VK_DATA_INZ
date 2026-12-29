@@ -1,0 +1,13 @@
+size,stack,vacancies,paid,before,after
+1,mysql,23,18,,120712.5
+1,git,25,17,,152931.46
+1,laravel,23,15,,130500.0
+1,javascript,17,12,,129412.5
+1,jquery,12,11,,128325.0
+1,linux,13,10,,150639.89
+2,mysql + php,23,18,,120712.5
+2,git + php,25,17,,152931.46
+2,laravel + php,23,15,,130500.0
+2,javascript + php,17,12,,129412.5
+2,jquery + php,12,11,,128325.0
+2,linux + php,13,10,,150639.89

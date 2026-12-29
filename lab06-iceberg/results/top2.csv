@@ -1,0 +1,11 @@
+stack,hw3_count,gold_count,paid,hw3_tag_median,current_median
+git + php,25,25,17,,152931.46
+laravel + php,23,23,15,,130500.0
+mysql + php,23,23,18,,120712.5
+javascript + php,17,17,12,,129412.5
+docker + php,13,13,9,,
+git + laravel,13,13,9,,
+laravel + mysql,13,13,9,,
+linux + php,13,13,10,,150639.89
+php + postgresql,13,13,6,,
+php + symfony,13,13,7,,

@@ -1,0 +1,1 @@
+OSError: When completing multiple part upload for key 'php_20261229_142935/bronze/metadata/00000-d476cc6d-4c69-488c-a7b6-042dc229643c.metadata.json' in bucket 'iceberg-dz6': AWS Error NO_SUCH_KEY during CompleteMultipartUpload operation: The specified key does not exist.
